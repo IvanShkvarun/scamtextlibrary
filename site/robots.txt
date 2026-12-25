@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scamtextlibrary.com/sitemap.xml
